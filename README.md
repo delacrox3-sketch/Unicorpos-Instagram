@@ -13,12 +13,61 @@ indo ao ar sem ninguém ter lido antes.
 | Situação | O que acontece |
 |---|---|
 | Dia útil com peça pronta | Publica: imagem + legenda + localização + texto alternativo |
+| Dia útil com **carrossel** (campo `imagens`, 2 a 10 telas) | Publica o carrossel: as telas na ordem da lista + legenda + localização + texto alternativo por tela |
+| Carrossel com tela faltando em `img/`, mais de 10 telas ou `alt_texts` do tamanho errado | **Não publica.** Manda e-mail dizendo o que corrigir |
 | Peça de **odontologia** (dias 7 e 28) | **Não publica.** Manda e-mail para você aprovar |
 | Dia de story que dependia de conteúdo seu | Publica uma peça do banco de reserva |
 | Banco de reserva esgotado (dias 21, 24, 27) | Manda e-mail pedindo uma peça |
 | Sábado, domingo ou feriado | Não faz nada |
 | Passou do dia 30 | Manda e-mail avisando que o mês 1 acabou |
 | Deu erro na publicação | Manda e-mail com a legenda, para você publicar à mão |
+
+### Carrossel
+
+Uma entrada de imagem única usa `"imagem": "img/XXX.jpg"`, como sempre. Para
+carrossel, use `"imagens"` com as telas **na ordem em que aparecem**:
+
+```json
+{
+  "dia": 20,
+  "acao": "publicar",
+  "arquivo": "HARM-NATU",
+  "imagens": ["img/HARM-NATU-01.jpg", "img/HARM-NATU-02.jpg", "img/HARM-NATU-03.jpg"],
+  "categoria": "estetica",
+  "tipo": "carrossel",
+  "legenda": "...",
+  "alt_text": "descrição da capa",
+  "alt_texts": ["descrição da tela 1", "descrição da tela 2", "descrição da tela 3"]
+}
+```
+
+- **De 2 a 10 telas.** Uma lista com 1 só imagem é publicada como imagem única.
+- **`alt_texts`** é opcional: um texto por tela, mesma ordem. Sem ele, o
+  `alt_text` vai só na tela 1. Se a API recusar texto alternativo em tela de
+  carrossel, o robô publica a tela sem ele e manda e-mail pedindo para colocar à
+  mão.
+- Legenda e localização vão no post (uma vez só), não em cada tela.
+- Localização recusada: igual à imagem única, refaz o carrossel sem geotag e avisa.
+- Antes de esperar e publicar, o robô confere se cada tela existe em `img/`. Se
+  faltar alguma, não publica nada.
+- Todas as telas devem ter o mesmo tamanho (o Instagram corta tudo na proporção da
+  tela 1). Use 1080 x 1350.
+
+Para gerar as telas em JPEG a partir dos PNG:
+
+```bash
+python3 ferramentas/preparar_imagens.py --carrossel HARM-NATU tela1.png tela2.png tela3.png
+```
+
+Ele grava `img/HARM-NATU-01.jpg`, `-02`, ... (JPEG qualidade 95, cor em
+resolução cheia para o texto não borrar) e imprime o trecho `"imagens"` pronto
+para colar.
+
+Teste sem publicar, com um calendário de teste:
+
+```bash
+python3 publicar.py --dry-run --dia 20 --calendario /caminho/calendario-teste.json
+```
 
 Feriados já cadastrados para 2026 e 2027, incluindo os do DF (30/11, Dia do
 Evangélico). **7 de setembro de 2026 cai numa segunda** e é pulado — o calendário
@@ -226,7 +275,7 @@ em silêncio. O workflow `renovar-token.yml` renova todo dia 1º e manda e-mail 
 falhar. Ainda assim, vale conferir o perfil de vez em quando.
 
 **Limite da API:** 25 posts publicados por API a cada 24h. Um por dia útil não
-chega perto.
+chega perto. Carrossel conta como 1 post.
 
 **Se o GitHub Actions ficar 60 dias sem rodar** em repositório sem atividade, o
 cron é desativado. Um commit qualquer reativa.

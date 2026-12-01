@@ -12,8 +12,15 @@ Decisoes que ele toma sozinho:
   - dia sem peca no calendario -> manda e-mail avisando
   - passou do dia 30         -> manda e-mail de fim de mes
 
+Formatos de post:
+  - imagem unica: campo "imagem" ("img/XXX.jpg"), como sempre foi
+  - carrossel:    campo "imagens" (lista de 2 a 10 "img/XXX-01.jpg", na ordem
+                  das telas). Opcional "alt_texts" (um texto por tela, mesma
+                  ordem). Sem "alt_texts", o "alt_text" vai so na tela 1.
+
 Modo de teste, sem tocar na rede:
     python3 publicar.py --dry-run --data 2026-09-08
+    python3 publicar.py --dry-run --dia 20 --calendario /tmp/calendario-teste.json
 """
 
 import argparse
@@ -128,22 +135,159 @@ def publicar_imagem(ig_user_id, token, image_url, legenda, alt_text, location_id
     if not creation_id:
         raise RuntimeError("A API nao devolveu id de container: %s" % container)
 
-    # O container leva alguns segundos para ficar pronto. Publicar cedo demais
-    # devolve erro 9007. Espera ate FINISHED.
-    for _ in range(20):
-        estado = chamar("%s/%s?fields=status_code&access_token=%s" % (
-            API, creation_id, urllib.parse.quote(token)))
-        if estado.get("status_code") == "FINISHED":
-            break
-        if estado.get("status_code") == "ERROR":
-            raise RuntimeError("Container falhou no processamento: %s" % estado)
-        time.sleep(5)
+    esperar_container(creation_id, token)
 
     resultado = chamar("%s/%s/media_publish" % (API, ig_user_id), {
         "creation_id": creation_id,
         "access_token": token,
     })
     return resultado.get("id")
+
+
+def esperar_container(creation_id, token):
+    """
+    O container leva alguns segundos para ficar pronto. Publicar cedo demais
+    devolve erro 9007. Espera ate FINISHED.
+    """
+    for _ in range(20):
+        estado = chamar("%s/%s?fields=status_code&access_token=%s" % (
+            API, creation_id, urllib.parse.quote(token)))
+        if estado.get("status_code") == "FINISHED":
+            return
+        if estado.get("status_code") == "ERROR":
+            raise RuntimeError("Container falhou no processamento: %s" % estado)
+        time.sleep(5)
+
+
+# Limites da API para carrossel: de 2 a 10 itens, e o post inteiro conta como
+# 1 publicacao no limite de 25 por 24 h.
+CARROSSEL_MIN = 2
+CARROSSEL_MAX = 10
+
+
+def criar_item_carrossel(ig_user_id, token, image_url, alt_text):
+    """
+    Cria o container de UMA tela do carrossel (is_carousel_item=true).
+    Item de carrossel nao leva legenda nem localizacao: isso vai no container pai.
+
+    Devolve (creation_id, alt_recusado). Se a API recusar o alt_text no item,
+    tenta de novo sem ele, em vez de perder o post, e avisa por quem chamou.
+    """
+    campos = {
+        "image_url": image_url,
+        "is_carousel_item": "true",
+        "access_token": token,
+    }
+    if alt_text:
+        campos["alt_text"] = alt_text[:1000]
+
+    alt_recusado = False
+    try:
+        container = chamar("%s/%s/media" % (API, ig_user_id), campos)
+    except RuntimeError as e:
+        if not (alt_text and "alt_text" in str(e)):
+            raise
+        print("AVISO: a API recusou alt_text em item de carrossel (%s). "
+              "Criando a tela sem ele." % e)
+        campos.pop("alt_text")
+        alt_recusado = True
+        container = chamar("%s/%s/media" % (API, ig_user_id), campos)
+
+    creation_id = container.get("id")
+    if not creation_id:
+        raise RuntimeError("A API nao devolveu id de container da tela: %s" % container)
+    return creation_id, alt_recusado
+
+
+def publicar_carrossel(ig_user_id, token, image_urls, legenda, alt_texts, location_id):
+    """
+    Publicacao de carrossel em tres passos, como a API exige:
+      1. um container por tela, com is_carousel_item=true
+      2. um container pai media_type=CAROUSEL com children, legenda e localizacao
+      3. publica o container pai
+
+    Devolve (media_id, avisos). avisos e' uma lista de textos que nao impediram
+    a publicacao mas precisam chegar ao Leonardo (hoje: alt_text recusado).
+    """
+    if not (CARROSSEL_MIN <= len(image_urls) <= CARROSSEL_MAX):
+        raise RuntimeError("Carrossel precisa de %d a %d imagens, veio %d."
+                           % (CARROSSEL_MIN, CARROSSEL_MAX, len(image_urls)))
+
+    avisos = []
+    filhos = []
+    api_recusa_alt = False
+    for i, url in enumerate(image_urls):
+        alt = alt_texts[i] if i < len(alt_texts) else ""
+        if alt and api_recusa_alt:
+            # Ja recusou numa tela anterior: nao insiste, para nao encher a conta
+            # de chamadas com erro.
+            avisos.append("Tela %d: foi sem texto alternativo (a API recusou "
+                          "alt_text em item de carrossel)." % (i + 1))
+            alt = ""
+        creation_id, alt_recusado = criar_item_carrossel(ig_user_id, token, url, alt)
+        if alt_recusado:
+            api_recusa_alt = True
+            avisos.append("Tela %d: a API recusou o alt_text; a tela foi sem texto "
+                          "alternativo." % (i + 1))
+        esperar_container(creation_id, token)
+        filhos.append(creation_id)
+
+    campos = {
+        "media_type": "CAROUSEL",
+        "children": ",".join(filhos),
+        "caption": legenda,
+        "access_token": token,
+    }
+    if location_id:
+        campos["location_id"] = location_id
+
+    pai = chamar("%s/%s/media" % (API, ig_user_id), campos)
+    pai_id = pai.get("id")
+    if not pai_id:
+        raise RuntimeError("A API nao devolveu id do container do carrossel: %s" % pai)
+
+    esperar_container(pai_id, token)
+
+    resultado = chamar("%s/%s/media_publish" % (API, ig_user_id), {
+        "creation_id": pai_id,
+        "access_token": token,
+    })
+    return resultado.get("id"), avisos
+
+
+def imagens_do_item(item):
+    """
+    Le o formato do post a partir da entrada do dia.
+
+    Devolve (imagens, alt_texts, erro):
+      - imagem unica: imagens = [item["imagem"]], alt_texts = [item["alt_text"]]
+      - carrossel:    imagens = item["imagens"], alt_texts = item["alt_texts"]
+                      ou, sem ela, [item["alt_text"]] (so a tela 1)
+      - erro: texto explicando por que a entrada nao serve (nada deve ir ao ar)
+
+    Uma lista "imagens" com 1 so imagem e' tratada como imagem unica.
+    """
+    lista = item.get("imagens")
+    if lista is None:
+        if not item.get("imagem"):
+            return None, None, "a entrada nao tem 'imagem' nem 'imagens'."
+        return [item["imagem"]], [item.get("alt_text", "")], None
+
+    if not isinstance(lista, list) or not all(isinstance(x, str) and x for x in lista):
+        return None, None, "'imagens' precisa ser uma lista de caminhos (\"img/XXX.jpg\")."
+    if len(lista) > CARROSSEL_MAX:
+        return None, None, ("'imagens' tem %d itens; a API aceita no maximo %d."
+                            % (len(lista), CARROSSEL_MAX))
+    if not lista:
+        return None, None, "'imagens' esta vazia."
+
+    alts = item.get("alt_texts")
+    if alts is None:
+        alts = [item.get("alt_text", "")]
+    elif not isinstance(alts, list) or len(alts) != len(lista):
+        return None, None, ("'alt_texts' precisa ser uma lista com um texto por imagem "
+                            "(%d imagens)." % len(lista))
+    return lista, alts, None
 
 
 # ---------------------------------------------------------------------------
@@ -194,9 +338,11 @@ def main():
                    help="mostra o que faria, sem chamar a API nem enviar e-mail")
     p.add_argument("--data", help="finge que hoje e' esta data (AAAA-MM-DD)")
     p.add_argument("--dia", type=int, help="forca um numero de dia do calendario")
+    p.add_argument("--calendario", help="usa outro arquivo de calendario (so para teste)")
     args = p.parse_args()
 
-    with open(os.path.join(AQUI, "calendario.json"), encoding="utf-8") as fh:
+    caminho_cal = args.calendario or os.path.join(AQUI, "calendario.json")
+    with open(caminho_cal, encoding="utf-8") as fh:
         cal = json.load(fh)
 
     dia_1 = datetime.date.fromisoformat(cal["dia_1"])
@@ -266,15 +412,19 @@ def main():
         return 0
 
     if acao == "aprovar":
+        if item.get("imagens"):
+            linha_imagem = "Imagens (carrossel, nesta ordem):\n  " + "\n  ".join(item["imagens"])
+        else:
+            linha_imagem = "Imagem: img/%s.jpg" % item["arquivo"]
         corpo = (
             "Dia %d e' peca de ODONTOLOGIA — nao publiquei sozinho, conforme combinado.\n\n"
-            "Peca: %s\nImagem: img/%s.jpg\n\n"
+            "Peca: %s\n%s\n\n"
             "--- LEGENDA (copiar e colar) ---\n%s\n\n"
             "--- TEXTO ALTERNATIVO ---\n%s\n\n"
             "Lembretes: localizacao 'Planaltina (Distrito Federal)', nunca 'Planaltina de Goias'.\n"
             "Sem tabela de precos em peca de odontologia (CFO).\n"
             "RT: Dra. Mayra Gabriela Alves Cardona — CRO-DF n CD-10122.\n"
-        ) % (n, item["arquivo"], item["arquivo"], item["legenda"], item["alt_text"])
+        ) % (n, item["arquivo"], linha_imagem, item["legenda"], item.get("alt_text", ""))
         if not args.dry_run:
             enviar_email("UNICORPOS Instagram: aprovar post de odontologia (dia %d)" % n, corpo)
         print(corpo)
@@ -298,15 +448,48 @@ def main():
     token = os.environ.get("IG_TOKEN", "")
     location_id = os.environ.get("IG_LOCATION_ID", "")
 
-    image_url = "%s/%s" % (base, item["imagem"]) if base else "(BASE_URL_IMAGENS vazio)"
+    imagens, alt_texts, erro = imagens_do_item(item)
+    if erro:
+        corpo = ("Dia %d (%s) tem a entrada de imagem errada no calendario.json: %s\n\n"
+                 "Nao publiquei nada, por seguranca. Corrija o calendario.json."
+                 % (n, item.get("arquivo"), erro))
+        if not args.dry_run:
+            enviar_email("UNICORPOS Instagram: entrada errada no dia %d" % n, corpo)
+        print(corpo)
+        return 1
+    carrossel = len(imagens) >= CARROSSEL_MIN
+
+    if carrossel:
+        # Confere que cada tela existe no repositorio antes de esperar ate 90 min
+        # e chamar a API. Arquivo faltando vira URL 404 e o post morre no meio.
+        faltando = [c for c in imagens if not os.path.isfile(os.path.join(AQUI, c))]
+        if faltando:
+            corpo = ("Dia %d (%s) e' carrossel, mas faltam imagens no repositorio:\n  %s\n\n"
+                     "Nao publiquei nada. Rode ferramentas/preparar_imagens.py --carrossel "
+                     "e faca commit das imagens." % (n, item["arquivo"], "\n  ".join(faltando)))
+            if not args.dry_run:
+                enviar_email("UNICORPOS Instagram: faltam imagens do dia %d" % n, corpo)
+            print(corpo)
+            return 1
+
+    image_urls = ["%s/%s" % (base or "(BASE_URL_IMAGENS vazio)", c) for c in imagens]
+    image_url = "%s/%s" % (base, imagens[0]) if base else "(BASE_URL_IMAGENS vazio)"
 
     print("Peca:     %s" % item["arquivo"])
-    print("Imagem:   %s" % image_url)
+    if carrossel:
+        print("Formato:  carrossel com %d telas" % len(imagens))
+        for i, url in enumerate(image_urls):
+            alt = alt_texts[i] if i < len(alt_texts) else ""
+            print("  tela %02d: %s" % (i + 1, url))
+            print("           alt: %s" % (alt or "(sem alt)"))
+    else:
+        print("Imagem:   %s" % image_url)
     print("Categoria:%s" % item["categoria"])
     if item.get("substituido"):
         print("Nota:     %s" % item.get("observacao", ""))
     print("--- legenda ---\n%s\n---------------" % item["legenda"])
-    print("alt: %s" % item["alt_text"])
+    if not carrossel:
+        print("alt: %s" % item["alt_text"])
 
     if args.dry_run:
         print("\n[dry-run] Nada foi publicado.")
@@ -336,10 +519,31 @@ def main():
         print("Esperando %d min %d s antes de publicar." % (espera // 60, espera % 60))
         time.sleep(espera)
 
+    avisos = []
+
+    def publicar(local):
+        """Publica no formato da entrada (imagem unica ou carrossel)."""
+        if carrossel:
+            media_id, novos = publicar_carrossel(ig_user_id, token, image_urls,
+                                                 item["legenda"], alt_texts, local)
+            avisos[:] = novos  # so os avisos da tentativa que foi ao ar
+            return media_id
+        return publicar_imagem(ig_user_id, token, image_url,
+                               item["legenda"], item["alt_text"], local)
+
+    def avisar_alt():
+        """Post foi ao ar, mas alguma tela ficou sem texto alternativo."""
+        if avisos:
+            corpo = ("O post do dia %d (%s) foi publicado, mas:\n\n  %s\n\n"
+                     "Coloque o texto alternativo a mao no app (Editar > Texto "
+                     "alternativo) em cada tela citada."
+                     % (n, item["arquivo"], "\n  ".join(avisos)))
+            enviar_email("UNICORPOS Instagram: dia %d sem texto alternativo" % n, corpo)
+            print(corpo)
+
     sem_local = os.environ.get("PERMITIR_SEM_LOCALIZACAO", "1") != "0"
     try:
-        media_id = publicar_imagem(ig_user_id, token, image_url,
-                                   item["legenda"], item["alt_text"], location_id)
+        media_id = publicar(location_id)
     except Exception as e:
         # Localizacao recusada nao deveria custar o dia inteiro. Em 26/08/2026 o
         # post do dia 10 morreu exatamente assim, porque o IG_LOCATION_ID era um
@@ -348,8 +552,7 @@ def main():
         if location_id and sem_local and erro_de_localizacao(e):
             print("A Meta recusou o IG_LOCATION_ID. Republicando SEM localizacao.")
             try:
-                media_id = publicar_imagem(ig_user_id, token, image_url,
-                                           item["legenda"], item["alt_text"], None)
+                media_id = publicar(None)
             except Exception as e2:
                 corpo = ("Falhei ao publicar o dia %d (%s), com e sem localizacao.\n\n"
                          "Erro com localizacao: %s\n\nErro sem localizacao: %s\n\n"
@@ -370,6 +573,7 @@ def main():
             enviar_email("UNICORPOS Instagram: dia %d publicado SEM localizacao" % n, corpo)
             print(corpo)
             print("Publicado sem localizacao. media_id=%s" % media_id)
+            avisar_alt()
             return 0
 
         corpo = ("Falhei ao publicar o dia %d (%s).\n\nErro: %s\n\n"
@@ -380,6 +584,7 @@ def main():
         return 1
 
     print("Publicado. media_id=%s" % media_id)
+    avisar_alt()
     return 0
 
 

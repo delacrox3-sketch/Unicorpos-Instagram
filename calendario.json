@@ -120,6 +120,33 @@
       "alt_text": "Arte em fundo creme com moldura dourada, uma faixa escura com o título BLACK FRIDAY em letras douradas, o selo Último dia 27/11 e a lista dos pacotes de depilação a laser de 6 sessões em 6x sem juros, de R$ 61,50 a R$ 448,33 por mês. Um aviso diz que a sessão avulsa vale como parte do pacote se fechar em até 7 dias.",
       "origem": "mcp-unicorpos",
       "observacao": "Publicado pelo disparo manual em 27/11/2026 às 09:28 (America/Sao_Paulo), media_id=18147130393613868"
+    },
+    {
+      "dia": 19,
+      "acao": "publicar",
+      "arquivo": "HARM-NATU",
+      "imagens": [
+        "img/HARM-NATU-01.jpg",
+        "img/HARM-NATU-02.jpg",
+        "img/HARM-NATU-03.jpg",
+        "img/HARM-NATU-04.jpg",
+        "img/HARM-NATU-05.jpg",
+        "img/HARM-NATU-06.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "\"Tenho medo de ficar artificial.\" A gente entende.\n\nHarmonizar com equilíbrio começa por olhar o rosto inteiro, respeitar os traços que já são seus e tratar só o que faz sentido. Às vezes é uma região. Às vezes é prevenir.\n\nEssa conversa acontece na avaliação gratuita, antes de qualquer pagamento.\n\nAgende pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "alt_text": "Arte em fundo escuro com o texto: HARMONIZAÇÃO FACIAL SEM EXAGERO. Natural é questão de medida. E a medida muda de rosto para rosto.",
+      "alt_texts": [
+        "Arte em fundo escuro com o texto: HARMONIZAÇÃO FACIAL SEM EXAGERO. Natural é questão de medida. E a medida muda de rosto para rosto.",
+        "Arte em fundo escuro com o texto: UMA DÚVIDA IMPORTANTE. \"Tenho medo de ficar artificial\". Essa dúvida merece resposta antes de qualquer aplicação.",
+        "Arte em fundo escuro com o texto: O PONTO DE PARTIDA. Respeitar os traços que já são seus. A ideia é cuidar do que te incomoda e manter a expressão e a proporção do seu rosto.",
+        "Arte em fundo escuro com o texto: MENOS PODE SER MAIS. Nem toda região precisa ser tratada. Com um bom planejamento, às vezes tratar uma região já pode ajudar no equilíbrio do rosto. Outras vezes, a indicação são os cuidados preventivos.",
+        "Arte em fundo escuro com o texto: QUEM DEFINE. A avaliação define a indicação. Ela é gratuita, vem antes de qualquer pagamento e serve para alinhar o que você espera com o que faz sentido para o seu rosto.",
+        "Arte em fundo escuro com o texto: VAMOS CONVERSAR. Comece pela avaliação gratuita. Agende pelo WhatsApp e traga as suas dúvidas. A avaliação define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 3 do calendário de dezembro (Harmonização natural, artes v9). Revisor aprovou em 01/12/2026; publicação autorizada pelo Leonardo em 01/12/2026 (\"Pode publicar hoje\")."
     }
   ]
 }
