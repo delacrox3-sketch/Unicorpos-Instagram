@@ -147,6 +147,33 @@
       ],
       "origem": "mesa-unicorpos",
       "observacao": "Peça 3 do calendário de dezembro (Harmonização natural, artes v9). Revisor aprovou em 01/12/2026; publicação autorizada pelo Leonardo em 01/12/2026 (\"Pode publicar hoje\")."
+    },
+    {
+      "dia": 20,
+      "acao": "publicar",
+      "arquivo": "AVAL-PAGA",
+      "imagens": [
+        "img/AVAL-PAGA-01.jpg",
+        "img/AVAL-PAGA-02.jpg",
+        "img/AVAL-PAGA-03.jpg",
+        "img/AVAL-PAGA-04.jpg",
+        "img/AVAL-PAGA-05.jpg",
+        "img/AVAL-PAGA-06.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Antes de qualquer procedimento, a gente avalia. E antes de qualquer pagamento também.\n\nA avaliação é gratuita, leva cerca de 30 minutos e serve para uma coisa: entender se o que você quer faz sentido para o seu rosto, a sua pele e o seu momento.\n\nVocê sai com uma indicação clara. Ou com um \"agora não\", quando for o caso.\n\nAgende pelo WhatsApp, no link da bio.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "alt_text": "Arte em fundo escuro com o texto: Avaliação gratuita. Primeiro a gente avalia. Depois você decide. Arraste para entender por quê.",
+      "alt_texts": [
+        "Arte em fundo escuro com o texto: Avaliação gratuita. Primeiro a gente avalia. Depois você decide. Arraste para entender por quê.",
+        "Arte em fundo escuro com o texto: Um medo que trava. Pagar e descobrir que não era para você. Dá vontade de adiar o procedimento. E faz sentido: cada rosto e cada pele pedem uma indicação diferente.",
+        "Arte em fundo escuro com o texto: Como fazemos. A avaliação vem antes de qualquer pagamento. Ela é gratuita, dura cerca de 30 minutos e é feita pela responsável técnica da clínica.",
+        "Arte em fundo escuro com o texto: O que você leva dela. Uma indicação pensada para você. Você sai sabendo se o procedimento faz sentido para o seu caso, qual é o caminho e por quê. Se não houver indicação, a gente fala.",
+        "Arte em fundo escuro com o texto: Sem compromisso. Avaliar não obriga a fazer. Você recebe a orientação, tira as dúvidas e decide no seu tempo.",
+        "Arte em fundo escuro com o texto: Agende a sua. Comece pela avaliação gratuita. Chame a gente no WhatsApp pelo link da bio. A avaliação define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 6 do calendário de dezembro (Avaliação antes de pagar, artes v8). Revisor aprovou em 01/12/2026."
     }
   ]
 }
