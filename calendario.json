@@ -201,6 +201,33 @@
       ],
       "origem": "mesa-unicorpos",
       "observacao": "Peça 2 do calendário de dezembro (Olheira, boca e zigomático, artes v5), para 04/12/2026. Revisor aprovou em 01/12/2026."
+    },
+    {
+      "dia": 23,
+      "acao": "publicar",
+      "arquivo": "PRIM-VISI",
+      "imagens": [
+        "img/PRIM-VISI-01.jpg",
+        "img/PRIM-VISI-02.jpg",
+        "img/PRIM-VISI-03.jpg",
+        "img/PRIM-VISI-04.jpg",
+        "img/PRIM-VISI-05.jpg",
+        "img/PRIM-VISI-06.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Primeira vez numa clínica de estética? Funciona assim por aqui:\n\n1. Você chama no WhatsApp e escolhe o horário.\n2. Faz a avaliação gratuita, de cerca de 30 minutos, com a responsável técnica.\n3. Sai sabendo o que é indicado para você, e por quê.\n4. Decide no seu tempo, sem compromisso.\n\nO primeiro passo é uma mensagem.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "alt_text": "Arte em fundo creme com o símbolo da Unicorpos e o texto: Bastidores. Sua primeira visita, passo a passo. Para você chegar sabendo o que vai acontecer.",
+      "alt_texts": [
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Bastidores. Sua primeira visita, passo a passo. Para você chegar sabendo o que vai acontecer.",
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Passo 1. Você chama no WhatsApp. Conta o que te interessa e escolhe o melhor horário para a sua avaliação.",
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Passo 2. A avaliação gratuita. Cerca de 30 minutos com a responsável técnica. Ela ouve o que você quer, avalia o seu caso e explica as opções.",
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Passo 3. A indicação. Você sai sabendo o que é indicado para você e por quê. Se não houver indicação, isso também fica claro.",
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Passo 4. Você decide. Sem pressa e sem compromisso. Se quiser seguir, a gente agenda o procedimento.",
+        "Arte em fundo creme com o símbolo da Unicorpos e o texto: Primeiro passo. Agende a sua avaliação gratuita. Chame a gente no WhatsApp. A avaliação define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 7 do calendário de dezembro (Primeira visita, artes v7), para 07/12/2026. Revisor aprovou em 01/12/2026."
     }
   ]
 }
