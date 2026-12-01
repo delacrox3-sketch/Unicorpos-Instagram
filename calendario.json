@@ -174,6 +174,33 @@
       ],
       "origem": "mesa-unicorpos",
       "observacao": "Peça 6 do calendário de dezembro (Avaliação antes de pagar, artes v8). Revisor aprovou em 01/12/2026."
+    },
+    {
+      "dia": 22,
+      "acao": "publicar",
+      "arquivo": "PREE-REGI",
+      "imagens": [
+        "img/PREE-REGI-01.jpg",
+        "img/PREE-REGI-02.jpg",
+        "img/PREE-REGI-03.jpg",
+        "img/PREE-REGI-04.jpg",
+        "img/PREE-REGI-05.jpg",
+        "img/PREE-REGI-06.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Preenchimento vai além da boca: olheira e zigomático também estão entre as regiões tratadas aqui.\n\nCada uma tem a sua lógica. A olheira, por exemplo, pode ter causas diferentes, e nem todas pedem preenchimento.\n\nPor isso o caminho começa pela avaliação gratuita: ela olha o rosto inteiro e diz o que faz sentido para você.\n\nAgende pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "alt_text": "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Harmonização facial. Olheira, boca e zigomático: dá para tratar? Dá, geralmente com preenchimento. Mas cada região tem a sua indicação.",
+      "alt_texts": [
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Harmonização facial. Olheira, boca e zigomático: dá para tratar? Dá, geralmente com preenchimento. Mas cada região tem a sua indicação.",
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Olheira. Nem toda olheira é igual. Algumas têm a ver com volume, outras com cor ou com a flacidez da região. Por isso nem toda olheira pede preenchimento.",
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Boca. Volume na medida. O preenchimento labial pode trabalhar contorno e volume, respeitando o desenho da sua boca.",
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Zigomático. Contorno para o rosto. Na linha do osso da bochecha, o preenchimento pode trabalhar a definição e o contorno do rosto.",
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Quem define. Poder tratar não quer dizer precisar. A avaliação olha o rosto inteiro e diz se alguma dessas regiões faz sentido para você.",
+        "Arte com busto de mulher em escultura clara com detalhes dourados e o texto: Avaliação gratuita. Quer saber se é indicado para você? Agende pelo WhatsApp, sem compromisso. A avaliação define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 2 do calendário de dezembro (Olheira, boca e zigomático, artes v5), para 04/12/2026. Revisor aprovou em 01/12/2026."
     }
   ]
 }
