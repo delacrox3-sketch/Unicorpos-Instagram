@@ -110,8 +110,14 @@ SUBCODE_LOCAL_INVALIDO = 2207019
 
 
 def erro_de_localizacao(e):
-    texto = str(e)
-    return str(SUBCODE_LOCAL_INVALIDO) in texto or "localiza" in texto.lower()
+    # A Meta responde em ingles. Em 02, 04 e 07/12/2026 veio
+    # "(#100) Param location_id is not a valid location page ID", sem o
+    # subcode, e o robo nao reconheceu: perdeu 3 posts em vez de publicar sem
+    # localizacao.
+    texto = str(e).lower()
+    return (str(SUBCODE_LOCAL_INVALIDO) in texto
+            or "localiza" in texto
+            or "location" in texto)
 
 
 def publicar_imagem(ig_user_id, token, image_url, legenda, alt_text, location_id):
@@ -421,7 +427,7 @@ def main():
             "Peca: %s\n%s\n\n"
             "--- LEGENDA (copiar e colar) ---\n%s\n\n"
             "--- TEXTO ALTERNATIVO ---\n%s\n\n"
-            "Lembretes: localizacao 'Planaltina (Distrito Federal)', nunca 'Planaltina de Goias'.\n"
+            "Lembretes: localizacao 'Sobradinho, Distrito Federal'.\n"
             "Sem tabela de precos em peca de odontologia (CFO).\n"
             "RT: Dra. Mayra Gabriela Alves Cardona — CRO-DF n CD-10122.\n"
         ) % (n, item["arquivo"], linha_imagem, item["legenda"], item.get("alt_text", ""))
@@ -564,7 +570,7 @@ def main():
             corpo = (
                 "O post do dia %d (%s) foi publicado, mas SEM a localizacao.\n\n"
                 "A Meta recusou o IG_LOCATION_ID atual:\n%s\n\n"
-                "Marque 'Planaltina (Distrito Federal)' a mao neste post e corrija o\n"
+                "Marque 'Sobradinho, Distrito Federal' a mao neste post e corrija o\n"
                 "secret. Para achar e validar o id certo, rode na sua maquina:\n\n"
                 "  IG_USER_ID=... IG_TOKEN=... BASE_URL_IMAGENS=... \\\n"
                 "  python3 ferramentas/achar_local.py\n\n"
