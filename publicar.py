@@ -370,18 +370,22 @@ def main():
 
     dias = {d["dia"]: d for d in cal["dias"]}
 
-    # --- fim do mes 1 -------------------------------------------------------
-    if n > 30:
-        if n == 31 and not args.dry_run:
+    # --- fim do calendario ---------------------------------------------------
+    # Antes era fixo em 30. Em 08/12/2026 o calendario de dezembro passou do
+    # dia 30 (16/12) e o robo ia parar em silencio no meio da campanha de
+    # Natal. Agora o limite vem do calendario.json (campo "ultimo_dia").
+    ultimo = int(cal.get("ultimo_dia", 30))
+    if n > ultimo:
+        if n == ultimo + 1 and not args.dry_run:
             enviar_email(
-                "UNICORPOS Instagram: mes 1 encerrado",
-                "O calendario de 30 dias acabou.\n\n"
+                "UNICORPOS Instagram: calendario encerrado",
+                "O calendario acabou no dia %d.\n\n" % ultimo +
                 "Hora de revisar alcance, salvamentos e conversas iniciadas, e montar "
                 "o mes 2. Peca ao Claude o balanco e o novo calendario, rode\n"
                 "  python3 ferramentas/gerar_calendario.py\n"
                 "e faca commit do calendario.json novo.\n"
             )
-        print("Passou do dia 30. Mes 1 encerrado.")
+        print("Passou do dia %d. Calendario encerrado." % ultimo)
         return 0
 
     item = dias.get(n)

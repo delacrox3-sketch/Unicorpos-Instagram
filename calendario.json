@@ -3,6 +3,7 @@
   "dia_1": "2026-11-03",
   "fuso": "America/Sao_Paulo",
   "conta": "@unicorposclinica",
+  "ultimo_dia": 40,
   "regras": [
     "Localizacao: unidade de Sobradinho (Edificio Trindade, Sobradinho/DF). Confira o IG_LOCATION_ID antes de ligar o robo.",
     "Texto alternativo sempre preenchido.",
@@ -149,6 +150,38 @@
       "observacao": "Peça 3 do calendário de dezembro (Harmonização natural, artes v9). Revisor aprovou em 01/12/2026; publicação autorizada pelo Leonardo em 01/12/2026 (\"Pode publicar hoje\")."
     },
     {
+      "dia": 25,
+      "acao": "publicar",
+      "arquivo": "PREE-TOXI",
+      "imagens": [
+        "img/PREE-TOXI-01.jpg",
+        "img/PREE-TOXI-02.jpg",
+        "img/PREE-TOXI-03.jpg",
+        "img/PREE-TOXI-04.jpg",
+        "img/PREE-TOXI-05.jpg",
+        "img/PREE-TOXI-06.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Preenchimento e toxina aparecem juntos em conversas sobre harmonização facial. Mas cada um tem a sua função.\n\nO preenchimento, com ácido hialurônico, trabalha volume e contorno. A toxina suaviza as linhas que aparecem com o movimento do rosto.\n\nQual faz sentido para você, um, outro ou os dois, quem responde é a avaliação gratuita.\n\nAgende pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "alt_text": "Arte em fundo creme com o texto: Harmonização facial. Preenchimento ou toxina: qual a diferença? Os dois são feitos no rosto, mas cuidam de coisas diferentes.",
+      "alt_texts": [
+        "Arte em fundo creme com o texto: Harmonização facial. Preenchimento ou toxina: qual a diferença? Os dois são feitos no rosto, mas cuidam de coisas diferentes.",
+        "Arte com busto feminino em tom marfim, como escultura, com pontos dourados marcando regiões do rosto, e o texto: Preenchimento. Repõe volume e contorno. Feito com ácido hialurônico, por região do rosto: boca, malar, zigomático, olheira ou mento.",
+        "Arte com busto feminino em tom marfim, como escultura, com pontos dourados marcando regiões do rosto, e o texto: Toxina botulínica. Suaviza as linhas de expressão. Aplicada em regiões como testa, glabela e ao redor dos olhos, onde as linhas marcam com o movimento do rosto.",
+        "Arte em fundo creme com o texto: Dá para combinar? Em alguns casos, sim. Tem quem faça os dois. Se isso faz sentido para você, quem diz é a avaliação, olhando o seu rosto de perto.",
+        "Arte em fundo creme com o texto: Antes de escolher. Quem indica a técnica é a avaliação. Você conta o que te incomoda. A responsável técnica indica o caminho, ou diz que não é o momento.",
+        "Arte em fundo creme com o texto: Avaliação gratuita. Tire a dúvida olhando o seu rosto. Agende pelo WhatsApp, sem compromisso. A avaliação define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 1 do calendário de dezembro (Preenchimento ou toxina, artes v8), para 09/12/2026. Revisor aprovou em 01/12/2026. Leonardo assumiu o risco do CRBM (Decisoes 25/11). Não impulsionar."
+    },
+    {
+      "dia": 26,
+      "acao": "avisar",
+      "observacao": "Previsto para 10/12 no calendário de dezembro: Natal 3 · Como funciona o Vale Unicorpos (carrossel). Falta: decisões do vale e ok final do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
       "dia": 27,
       "acao": "publicar",
       "arquivo": "AVAL-PAGA",
@@ -203,6 +236,11 @@
       "observacao": "Peça 2 do calendário de dezembro (Olheira, boca e zigomático, artes v5), para 04/12/2026. Revisor aprovou em 01/12/2026. Remarcado em 08/12/2026 do dia 22 para o dia 28 (14/12/2026): falhou porque a Meta recusou a localização."
     },
     {
+      "dia": 29,
+      "acao": "avisar",
+      "observacao": "Previsto para 15/12 no calendário de dezembro: Natal 4 · Amigo secreto (post). Falta: texto completo depois das decisões do vale, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
       "dia": 30,
       "acao": "publicar",
       "arquivo": "PRIM-VISI",
@@ -230,31 +268,34 @@
       "observacao": "Peça 7 do calendário de dezembro (Primeira visita, artes v7), para 07/12/2026. Revisor aprovou em 01/12/2026. Remarcado em 08/12/2026 do dia 23 para o dia 30 (16/12/2026): falhou porque a Meta recusou a localização."
     },
     {
-      "dia": 25,
-      "acao": "publicar",
-      "arquivo": "PREE-TOXI",
-      "imagens": [
-        "img/PREE-TOXI-01.jpg",
-        "img/PREE-TOXI-02.jpg",
-        "img/PREE-TOXI-03.jpg",
-        "img/PREE-TOXI-04.jpg",
-        "img/PREE-TOXI-05.jpg",
-        "img/PREE-TOXI-06.jpg"
-      ],
-      "categoria": "estetica",
-      "tipo": "carrossel",
-      "legenda": "Preenchimento e toxina aparecem juntos em conversas sobre harmonização facial. Mas cada um tem a sua função.\n\nO preenchimento, com ácido hialurônico, trabalha volume e contorno. A toxina suaviza as linhas que aparecem com o movimento do rosto.\n\nQual faz sentido para você, um, outro ou os dois, quem responde é a avaliação gratuita.\n\nAgende pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
-      "alt_text": "Arte em fundo creme com o texto: Harmonização facial. Preenchimento ou toxina: qual a diferença? Os dois são feitos no rosto, mas cuidam de coisas diferentes.",
-      "alt_texts": [
-        "Arte em fundo creme com o texto: Harmonização facial. Preenchimento ou toxina: qual a diferença? Os dois são feitos no rosto, mas cuidam de coisas diferentes.",
-        "Arte com busto feminino em tom marfim, como escultura, com pontos dourados marcando regiões do rosto, e o texto: Preenchimento. Repõe volume e contorno. Feito com ácido hialurônico, por região do rosto: boca, malar, zigomático, olheira ou mento.",
-        "Arte com busto feminino em tom marfim, como escultura, com pontos dourados marcando regiões do rosto, e o texto: Toxina botulínica. Suaviza as linhas de expressão. Aplicada em regiões como testa, glabela e ao redor dos olhos, onde as linhas marcam com o movimento do rosto.",
-        "Arte em fundo creme com o texto: Dá para combinar? Em alguns casos, sim. Tem quem faça os dois. Se isso faz sentido para você, quem diz é a avaliação, olhando o seu rosto de perto.",
-        "Arte em fundo creme com o texto: Antes de escolher. Quem indica a técnica é a avaliação. Você conta o que te incomoda. A responsável técnica indica o caminho, ou diz que não é o momento.",
-        "Arte em fundo creme com o texto: Avaliação gratuita. Tire a dúvida olhando o seu rosto. Agende pelo WhatsApp, sem compromisso. A avaliação define a indicação de cada procedimento."
-      ],
-      "origem": "mesa-unicorpos",
-      "observacao": "Peça 1 do calendário de dezembro (Preenchimento ou toxina, artes v8), para 09/12/2026. Revisor aprovou em 01/12/2026. Leonardo assumiu o risco do CRBM (Decisoes 25/11). Não impulsionar."
+      "dia": 31,
+      "acao": "avisar",
+      "observacao": "Previsto para 17/12 no calendário de dezembro: Natal 5 · Para quem vai dar presente (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
+      "dia": 32,
+      "acao": "avisar",
+      "observacao": "Previsto para 18/12 no calendário de dezembro: Peça 4 · Laser em sessões (carrossel). Bloqueado: decisão sobre 'pacotes', arte nova das telas 4 e 6 e ciência da RT na legenda. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
+      "dia": 33,
+      "acao": "avisar",
+      "observacao": "Previsto para 21/12 no calendário de dezembro: Peça 10 · Quem aplica (post). Bloqueado: arte nova com nome e registro. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
+      "dia": 35,
+      "acao": "avisar",
+      "observacao": "Previsto para 23/12 no calendário de dezembro: Natal 7 · Última hora (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
+      "dia": 37,
+      "acao": "avisar",
+      "observacao": "Previsto para 28/12 no calendário de dezembro: Natal 8 · Ganhou um Vale Unicorpos? (carrossel). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+    },
+    {
+      "dia": 39,
+      "acao": "avisar",
+      "observacao": "Previsto para 30/12 no calendário de dezembro: Natal 9 · E o seu presente, quem dá? (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
     }
   ]
 }
