@@ -9,6 +9,11 @@ on:
     # portfólio já foi restringido por automação e horário cravado é assinatura
     # de máquina.
     - cron: "7 12 * * 1-5"
+    # Reservas (09/12/2026): o GitHub atrasa horas ou pula o agendamento.
+    # 11:37 e 14:07 em Brasilia. Se o post do dia ja estiver no ar, a trava
+    # contra post repetido do publicar.py faz a reserva sair sem publicar.
+    - cron: "37 14 * * 1-5"
+    - cron: "7 17 * * 1-5"
   workflow_dispatch:
     inputs:
       dia:

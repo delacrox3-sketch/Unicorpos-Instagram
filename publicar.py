@@ -104,6 +104,34 @@ def chamar(url, dados=None, tentativas=3):
     raise ultimo
 
 
+# ---------------------------------------------------------------------------
+# Trava contra post repetido (09/12/2026)
+# ---------------------------------------------------------------------------
+# O agendamento do GitHub atrasa horas e as vezes pula o dia. Para recuperar
+# um dia perdido roda-se o disparo manual, e o agendado atrasado pode chegar
+# depois e publicar o mesmo post de novo. Antes de publicar, o robo olha os
+# ultimos posts do perfil: se ja existe um com o mesmo comeco de legenda, nao
+# publica. Se a consulta falhar, segue e publica (perder o dia e' pior).
+
+def _norm(texto):
+    return " ".join((texto or "").split()).lower()[:80]
+
+
+def ja_no_ar(ig_user_id, token, legenda):
+    url = "%s/%s/media?fields=caption,timestamp,permalink&limit=15&access_token=%s" % (
+        API, ig_user_id, urllib.parse.quote(token))
+    try:
+        dados = chamar(url)
+    except Exception as e:
+        print("AVISO: nao consegui conferir os ultimos posts (%s). Sigo." % e)
+        return None
+    alvo = _norm(legenda)
+    for m in dados.get("data", []):
+        if alvo and _norm(m.get("caption")) == alvo:
+            return m
+    return None
+
+
 # Subcode que a Meta devolve quando o location_id nao existe, nao e' um local
 # fisico ou nao pode ser visto pela conta. Ver ferramentas/achar_local.py.
 SUBCODE_LOCAL_INVALIDO = 2207019
@@ -516,6 +544,17 @@ def main():
         # Nao e' fatal, mas e' exatamente o erro que ja deu retrabalho antes.
         print("AVISO: IG_LOCATION_ID vazio — o post vai sem localizacao.")
 
+    def conferir_repetido(momento):
+        m = ja_no_ar(ig_user_id, token, item["legenda"])
+        if m:
+            print("Dia %d (%s) ja esta no ar (%s, %s). Nao publico de novo (%s)."
+                  % (n, item["arquivo"], m.get("timestamp"), m.get("permalink"), momento))
+            return True
+        return False
+
+    if conferir_repetido("antes da espera"):
+        return 0
+
     # ---- espera aleatoria -------------------------------------------------
     # O portfolio da UNICORPOS ja foi restringido pela Meta em 09/06/2026 por
     # "automacao que nao segue as regras". Publicar as 09:00:00 cravadas, todo
@@ -528,6 +567,9 @@ def main():
         espera = random.randint(0, jitter_max * 60)
         print("Esperando %d min %d s antes de publicar." % (espera // 60, espera % 60))
         time.sleep(espera)
+
+    if conferir_repetido("depois da espera"):
+        return 0
 
     avisos = []
 
