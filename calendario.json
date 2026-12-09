@@ -3,7 +3,7 @@
   "dia_1": "2026-11-03",
   "fuso": "America/Sao_Paulo",
   "conta": "@unicorposclinica",
-  "ultimo_dia": 40,
+  "ultimo_dia": 60,
   "regras": [
     "Localizacao: unidade de Sobradinho (Edificio Trindade, Sobradinho/DF). Confira o IG_LOCATION_ID antes de ligar o robo.",
     "Texto alternativo sempre preenchido.",
@@ -372,6 +372,255 @@
       "alt_text": "Arte em fundo creme com uma caixa de presente e uma árvore de Natal de cerâmica com fio dourado e o texto: Para você. E o seu presente, quem dá? Dezembro foi de cuidar da lista de todo mundo. A sua pode começar pela avaliação gratuita. A avaliação gratuita define a indicação de cada procedimento.",
       "origem": "mesa-unicorpos",
       "observacao": "Natal, para 30/12/2026. Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
+    },
+    {
+      "dia": 41,
+      "acao": "publicar",
+      "arquivo": "JAN-0104-AVAL",
+      "imagem": "img/JAN-0104-AVAL.jpg",
+      "alt_text": "Arte em fundo creme com um busto de cerâmica com fio dourado e o texto: Avaliação antes de tudo. Em 2027, comece pela avaliação. Antes de escolher um procedimento, entenda o que faz sentido para você. Sem lista pronta e sem a pressa de dezembro. A avaliação gratuita define a indicação de cada procedimento.",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Janeiro chega com lista: o que fazer, o que mudar, o que começar.\n\nNa estética, a lista boa vem depois da avaliação. É nela que você conta o que te incomoda, ouve o que é indicado para o seu caso e entende por quê. Às vezes é um procedimento. Às vezes é esperar.\n\nA avaliação é gratuita, e a decisão continua sua.\n\nAgende pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N1 · Em 2027, comece pela avaliação, para 04/01/2027 (arte v02, busto de cerâmica). Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 43,
+      "acao": "avisar",
+      "arquivo": "JAN-0106-FOTO",
+      "imagens": [
+        "img/JAN-0106-FOTO-01.jpg",
+        "img/JAN-0106-FOTO-02.jpg",
+        "img/JAN-0106-FOTO-03.jpg",
+        "img/JAN-0106-FOTO-04.jpg",
+        "img/JAN-0106-FOTO-05.jpg",
+        "img/JAN-0106-FOTO-06.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme com um tecido de seda e o texto: Depilação a laser. Por que o tom da sua pele entra na conta? Tem nome: fototipo.",
+        "Arte em fundo creme com um tecido de seda e o texto: Fototipo. Uma escala dos tons de pele. Ela vai da pele mais clara à mais escura e mostra como cada uma reage ao sol.",
+        "Arte em fundo creme com um botão de cerâmica e o texto: Por que importa. O laser é ajustado para a sua pele. A configuração do aparelho leva em conta o tom da pele e a cor do pelo. Por isso a avaliação vem antes da primeira sessão.",
+        "Arte em fundo creme com um sol de cerâmica e o texto: Pele bronzeada. Sol e laser pedem cuidado. Pele bronzeada muda a conta. Os cuidados com o sol antes e durante o tratamento são orientados na avaliação.",
+        "Arte em fundo creme com pedras de cerâmica e o texto: Cada pele, um plano. O fototipo ajuda a montar o seu. Ele entra na escolha da configuração, do intervalo entre as sessões e dos cuidados de cada etapa.",
+        "Arte em fundo creme com um tecido de seda e o texto: Avaliação gratuita. Conheça o seu fototipo antes de começar. Agende pelo WhatsApp. A avaliação define a indicação e o plano de sessões para você."
+      ],
+      "alt_text": "Arte em fundo creme com um tecido de seda e o texto: Depilação a laser. Por que o tom da sua pele entra na conta? Tem nome: fototipo.",
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Duas pessoas podem fazer laser na mesma área e ter planos diferentes. Um dos motivos é o fototipo, a escala que classifica a pele pelo tom e pela reação ao sol.\n\nO tom da pele e a cor do pelo entram na configuração do aparelho, no intervalo entre as sessões e nos cuidados com o sol.\n\nPor isso a primeira etapa é a avaliação gratuita.\n\nAgende pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "AVISO: a peça está pronta, mas NÃO publica até a Dra. Helena dar o ok nas telas 2 a 6 (se a avaliação identifica o fototipo e se as imagens não sugerem escala, número de etapas ou regulagem real), pendência da ficha das artes v4 (24/11/2026). Com o ok, trocar 'acao' de 'avisar' para 'publicar'. Nada foi publicado hoje. Peça 5 · Fototipo (pronta, artes v4 aprovadas em 24/11/2026; trava de IA assumida pelo Leonardo em 08/12/2026). Copy e artes aprovadas pelo Leonardo em 24/11/2026; entrada em janeiro pela decisão de 08/12/2026 (\"Sim, pode usar\"); carga no robô autorizada em 09/12/2026 (\"Pode carregar\")."
+    },
+    {
+      "dia": 45,
+      "acao": "publicar",
+      "arquivo": "JAN-0108-VERA",
+      "imagens": [
+        "img/JAN-0108-VERA-01.jpg",
+        "img/JAN-0108-VERA-02.jpg",
+        "img/JAN-0108-VERA-03.jpg",
+        "img/JAN-0108-VERA-04.jpg",
+        "img/JAN-0108-VERA-05.jpg",
+        "img/JAN-0108-VERA-06.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme com um sol de cerâmica e o texto: Depilação a laser. Laser no verão: pode? Pode, com cuidados. O que pesa é o sol.",
+        "Arte em fundo creme e o texto: O que pesa. O sol, mais que a estação. O cuidado é com a exposição ao sol, na praia, na piscina ou no caminho do dia a dia.",
+        "Arte em fundo creme e o texto: Pele bronzeada. Pele bronzeada muda a conduta. O laser é ajustado ao tom da sua pele. Se ela bronzeou, a sessão pode precisar de ajuste ou de outra data. Conte sempre ao chegar.",
+        "Arte em fundo creme com um sol de cerâmica e o texto: Antes e depois da sessão. O sol pede pausa. Por quantos dias evitar o sol e qual protetor usar, a gente orienta na avaliação, de acordo com a sua pele.",
+        "Arte em fundo creme e o texto: Viagem marcada? Planeje as sessões em volta dela. Vai para a praia ou para o bloco? Conte na avaliação. Dá para combinar as datas das sessões com os seus planos.",
+        "Arte em fundo creme e o texto: Avaliação gratuita. Cada pele pede um cuidado. Os cuidados com o sol no seu caso são orientados na avaliação. Agende pelo WhatsApp. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme com um sol de cerâmica e o texto: Depilação a laser. Laser no verão: pode? Pode, com cuidados. O que pesa é o sol.",
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Dá para fazer depilação a laser no verão? Dá, com cuidados.\n\nO que pesa é o sol, mais que a estação. O laser é ajustado ao tom da sua pele, e pele bronzeada muda a conduta. Às vezes a sessão precisa de ajuste ou de outra data.\n\nPor quantos dias evitar o sol e qual protetor usar, a gente orienta na avaliação, de acordo com a sua pele.\n\nTem viagem ou bloco marcado? Conte na avaliação gratuita, e a gente monta as datas das sessões com você.\n\nAgende pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N2 · Laser no verão: pode?, para 08/01/2027, na VERSÃO B (6 telas, sem os números da RT). PENDENTE: a RT confirmar as frases da tela 1 ('Pode, com cuidados') e da tela 3 ('Pele bronzeada muda a conduta'); se ela discordar, trocar antes de 08/01. Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 46,
+      "acao": "publicar",
+      "arquivo": "JAN-0111-CARN",
+      "imagens": [
+        "img/JAN-0111-CARN-01.jpg",
+        "img/JAN-0111-CARN-02.jpg",
+        "img/JAN-0111-CARN-03.jpg",
+        "img/JAN-0111-CARN-04.jpg",
+        "img/JAN-0111-CARN-05.jpg",
+        "img/JAN-0111-CARN-06.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme e o texto: Carnaval 2027. O Carnaval é em fevereiro. O que dá para planejar agora? Menos pressa, mais plano.",
+        "Arte em fundo creme e o texto: Como o laser funciona. O laser é feito em sessões. Com um intervalo entre elas, indicado na avaliação. Por isso o tratamento leva um tempo.",
+        "Arte em fundo creme e o texto: O que dá para fazer. Começar agora. A avaliação e o começo do plano cabem antes do Carnaval. O resto segue no ritmo da sua pele.",
+        "Arte em fundo creme e o texto: O que a gente não faz. Prometer resultado para uma data. Cada pele e cada pelo respondem no seu tempo. O que dá para combinar é o plano.",
+        "Arte em fundo creme e o texto: Bloco também é sol. Conte os seus planos. Se a pele bronzear no Carnaval, a sessão seguinte pode mudar de data. Na avaliação, a gente encaixa as datas.",
+        "Arte em fundo creme e o texto: Avaliação gratuita. Comece pelo plano. Agende pelo WhatsApp. A avaliação define a indicação e o plano de sessões para você. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme e o texto: Carnaval 2027. O Carnaval é em fevereiro. O que dá para planejar agora? Menos pressa, mais plano.",
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "O Carnaval é em fevereiro. Dá para começar pela avaliação agora? Dá. Dá para prometer resultado até lá? Não.\n\nO laser é feito em sessões, com um intervalo entre elas. Cada pele e cada pelo respondem no seu tempo, então o tratamento segue depois da folia também.\n\nO que cabe antes do Carnaval é o começo: a avaliação gratuita, o plano de sessões e as datas combinadas com os seus planos. Vai pegar sol no bloco? Conte para a gente, porque pele bronzeada muda a data da sessão seguinte.\n\nAgende pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N3 · O Carnaval é em fevereiro, para 11/01/2027 (tela 1 v03, telas 2 a 6 v02). Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 48,
+      "acao": "publicar",
+      "arquivo": "JAN-0113-LIST",
+      "imagem": "img/JAN-0113-LIST.jpg",
+      "alt_text": "Arte em fundo creme e o texto: Pergunta rápida. Qual cuidado entra na sua lista de 2027? Responde aqui nos comentários. A avaliação gratuita define a indicação de cada procedimento.",
+      "categoria": "institucional",
+      "tipo": "post",
+      "legenda": "Pergunta rápida: qual cuidado com você entra na sua lista deste ano?\n\nPode ser começar o laser, entender como funciona a harmonização facial, planejar as sessões de laser do ano ou marcar aquela avaliação que ficou para depois.\n\nResponde aqui embaixo. E se tiver uma dúvida, pode mandar também. As perguntas que chegarem podem virar post por aqui.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N4 · Qual cuidado entra na sua lista de 2027?, para 13/01/2027 (arte v02). Alguém precisa responder os comentários nas primeiras 48 horas, sem preço (valores pelo WhatsApp). Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 50,
+      "acao": "publicar",
+      "arquivo": "JAN-0115-VALE",
+      "imagem": "img/JAN-0115-VALE.jpg",
+      "alt_text": "Arte em fundo creme com um envelope e uma caixa de presente de cerâmica e o texto: Vale Unicorpos. Ganhou um vale e ainda não marcou? Chame no WhatsApp, informe o código e agende a sua avaliação gratuita. Sem pressa: são 12 meses. A avaliação gratuita define a indicação de cada procedimento.",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Ganhou um Vale Unicorpos no Natal e ele ainda está guardado? Tudo bem. Ele vale por 12 meses, contados da data da compra.\n\nQuando quiser usar, são três passos:\n1. Chame a Unicorpos no WhatsApp.\n2. Informe o código do vale.\n3. Agende a sua avaliação gratuita.\n\nÉ a avaliação que mostra o que faz sentido para você, e o crédito vai para o que ela indicar. Se a avaliação não indicar nenhum serviço, o valor volta para quem comprou o vale. Não vai usar? Pode passar o vale para outra pessoa.\n\nAs condições completas estão no destaque Vale-presente.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N5 · Ganhou um vale e ainda não marcou?, para 15/01/2027 (arte v02). A linha opcional [AGENDA DE JANEIRO] saiu porque o Leonardo não confirmou. Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 51,
+      "acao": "publicar",
+      "arquivo": "JAN-0118-DATA",
+      "imagens": [
+        "img/JAN-0118-DATA-01.jpg",
+        "img/JAN-0118-DATA-02.jpg",
+        "img/JAN-0118-DATA-03.jpg",
+        "img/JAN-0118-DATA-04.jpg",
+        "img/JAN-0118-DATA-05.jpg",
+        "img/JAN-0118-DATA-06.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme com um busto de cerâmica com fio dourado e o texto: Harmonização sem exagero. Tem uma data marcada? Comece com antecedência. Carnaval, casamento, formatura. A harmonização facial pede um tempo entre a aplicação e o grande dia.",
+        "Arte em fundo creme e o texto: Por que tempo. A região precisa se acomodar. Depois da aplicação, existe um período até a região se acomodar.",
+        "Arte em fundo creme e o texto: Quanto tempo. Depende do seu caso. O prazo entre a aplicação e a sua data, e se entra um retorno, a avaliação diz para você.",
+        "Arte em fundo creme e o texto: Na avaliação. O seu caso e a sua data. A avaliação vê o que é indicado, quanto tempo cada etapa pede e se cabe antes da data. Às vezes a resposta é depois.",
+        "Arte em fundo creme e o texto: Sem exagero. Com tempo, dá para fazer com calma. Planejar com antecedência ajuda a fazer só o que faz sentido para você, sem correr para caber num dia.",
+        "Arte em fundo creme e o texto: Avaliação gratuita. Conte a sua data na avaliação. Agende pelo WhatsApp. A avaliação define a indicação e o melhor momento para você. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme com um busto de cerâmica com fio dourado e o texto: Harmonização sem exagero. Tem uma data marcada? Comece com antecedência. Carnaval, casamento, formatura. A harmonização facial pede um tempo entre a aplicação e o grande dia.",
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Carnaval, casamento, formatura. Quando tem uma data marcada, a vontade é resolver tudo na última semana.\n\nNa harmonização facial, o tempo faz parte do cuidado. Depois da aplicação, existe um período até a região se acomodar. Quanto tempo antes da data, a avaliação diz para o seu caso.\n\nNa avaliação gratuita, conte a sua data. A gente vê o que é indicado, quanto tempo cada etapa pede e se cabe antes dela. Às vezes a resposta é depois, e tudo bem.\n\nAgende pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N6 · Tem uma data marcada?, para 18/01/2027, na VERSÃO B (tela 3 v03 sem número; demais v02). PENDENTE: a RT confirmar a frase da tela 2 ('existe um período até a região se acomodar'); se ela discordar, trocar antes de 18/01. Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 53,
+      "acao": "publicar",
+      "arquivo": "JAN-0120-AGOR",
+      "imagem": "img/JAN-0120-AGOR.jpg",
+      "alt_text": "Arte em fundo verde-escuro com uma ampulheta de cerâmica e o texto: Avaliação antes de tudo. Às vezes, a melhor indicação é esperar. Na avaliação, a resposta pode ser \"agora não\". Porque não é o momento, porque a técnica não combina com o que você espera ou porque outro caminho faz mais sentido. A avaliação gratuita define a indicação de cada procedimento.",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Nem toda avaliação termina num procedimento marcado. E isso é bom sinal.\n\nÀs vezes a resposta é \"agora não\". Pode ser o momento da sua pele, pode ser que a técnica não entregue o que você imagina, pode ser que outro caminho faça mais sentido.\n\nIndicar também é saber segurar. Você sai daqui com a verdade sobre o seu caso, e a decisão continua sua.\n\nAgende a sua avaliação gratuita pelo WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "Peça 8 · Quando a avaliação diz agora não (pronta; arte v06 = v05 aprovada com o rodapé 'gratuita', decisão de 09/12/2026). Copy e arte v05 aprovadas pelo Leonardo em novembro/2026; rodapé 'gratuita' (v06) aprovado em 09/12/2026 (\"Sim, em todas\" e \"Aprovo\"); carga autorizada em 09/12/2026 (\"Pode carregar\")."
+    },
+    {
+      "dia": 55,
+      "acao": "publicar",
+      "arquivo": "JAN-0122-PERG",
+      "imagens": [
+        "img/JAN-0122-PERG-01.jpg",
+        "img/JAN-0122-PERG-02.jpg",
+        "img/JAN-0122-PERG-03.jpg",
+        "img/JAN-0122-PERG-04.jpg",
+        "img/JAN-0122-PERG-05.jpg",
+        "img/JAN-0122-PERG-06.jpg",
+        "img/JAN-0122-PERG-07.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme com pedras de cerâmica com fio dourado e o texto: Perguntas do WhatsApp. As dúvidas que chegam por aqui. Uma resposta por tela.",
+        "Arte em fundo creme e o texto: \"A avaliação é paga?\" Não. A avaliação é gratuita e vem antes de qualquer procedimento.",
+        "Arte em fundo creme e o texto: \"Quanto tempo dura a avaliação?\" Cerca de 30 minutos, com a responsável técnica. Ela ouve o que você quer, avalia o seu caso e explica as opções.",
+        "Arte em fundo creme e o texto: \"Quanto custa?\" Depende do que a avaliação indicar para você. Os valores a gente passa no WhatsApp.",
+        "Arte em fundo creme e o texto: \"Quantas sessões de laser vou precisar?\" Depende da área, do pelo e da pele. O plano de sessões é definido na avaliação, com uma reavaliação no caminho.",
+        "Arte em fundo creme e o texto: \"O vale serve para qualquer serviço?\" O crédito vale para os serviços da clínica, no que a avaliação indicar.",
+        "Arte em fundo creme e o texto: Ficou alguma dúvida? Pergunte para a gente. No WhatsApp ou aqui nos comentários. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme com pedras de cerâmica com fio dourado e o texto: Perguntas do WhatsApp. As dúvidas que chegam por aqui. Uma resposta por tela.",
+      "categoria": "institucional",
+      "tipo": "carrossel",
+      "legenda": "Juntamos aqui as dúvidas que chegam no nosso WhatsApp, com a resposta de cada uma.\n\nA avaliação é gratuita, leva cerca de 30 minutos e é feita com a responsável técnica. Os valores dependem do que ela indicar, e a gente passa no WhatsApp. No laser, o plano de sessões depende da área, do pelo e da pele, e é definido na avaliação, com uma reavaliação no caminho.\n\nTem outra pergunta? Deixa aqui nos comentários. Ela pode entrar no próximo.\n\nAgende a sua avaliação gratuita pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N7 · Perguntas que chegam no WhatsApp, para 22/01/2027 (tela 1 v03, telas 2 a 7 v02). Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 56,
+      "acao": "publicar",
+      "arquivo": "JAN-0125-ROTI",
+      "imagens": [
+        "img/JAN-0125-ROTI-01.jpg",
+        "img/JAN-0125-ROTI-02.jpg",
+        "img/JAN-0125-ROTI-03.jpg",
+        "img/JAN-0125-ROTI-04.jpg",
+        "img/JAN-0125-ROTI-05.jpg",
+        "img/JAN-0125-ROTI-06.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme e o texto: Bastidores. Rotina corrida? Veja quanto tempo leva cada visita. Para encaixar o cuidado na sua semana.",
+        "Arte em fundo creme e o texto: Avaliação. Cerca de 30 minutos. Você conta o que quer, a responsável técnica avalia o seu caso e explica as opções.",
+        "Arte em fundo creme e o texto: Sessão de laser. De 30 a 45 minutos. O tempo muda conforme a área tratada.",
+        "Arte em fundo creme e o texto: Entre as sessões. O intervalo vem no seu plano. O tempo entre uma sessão e outra é indicado na avaliação. Com as datas na mão, fica mais fácil reservar o horário.",
+        "Arte em fundo creme e o texto: Horário. Das 9h às 19h. De segunda a sábado. Precisa remarcar? Avise pelo WhatsApp com 24 horas de antecedência.",
+        "Arte em fundo creme e o texto: Avaliação gratuita. Escolha o seu horário. Agende pelo WhatsApp. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme e o texto: Bastidores. Rotina corrida? Veja quanto tempo leva cada visita. Para encaixar o cuidado na sua semana.",
+      "categoria": "institucional",
+      "tipo": "carrossel",
+      "legenda": "Janeiro voltou com tudo: trabalho, escola, compromisso. Dá para encaixar o cuidado com você?\n\nA avaliação gratuita leva cerca de 30 minutos. A sessão de laser, de 30 a 45 minutos, conforme a área. E o intervalo entre as sessões vem no seu plano, então você já sai sabendo as próximas datas.\n\nO atendimento é das 9h às 19h, de segunda a sábado. Se precisar remarcar, é só avisar pelo WhatsApp com 24 horas de antecedência.\n\nAgende pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N8 · Rotina corrida?, para 25/01/2027 (artes v01). Dados da clínica do Leonardo (09/12/2026). PENDENTE: confirmar se a clínica marca a próxima sessão na saída; se não, trocar na legenda 'então você já sai sabendo as próximas datas' por 'então dá para se programar' antes de 25/01. Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 58,
+      "acao": "publicar",
+      "arquivo": "JAN-0127-HOME",
+      "imagens": [
+        "img/JAN-0127-HOME-01.jpg",
+        "img/JAN-0127-HOME-02.jpg",
+        "img/JAN-0127-HOME-03.jpg",
+        "img/JAN-0127-HOME-04.jpg",
+        "img/JAN-0127-HOME-05.jpg"
+      ],
+      "alt_texts": [
+        "Arte em fundo creme com um busto masculino de cerâmica com fio dourado e o texto: Para eles. Homem também se cuida aqui. Laser e harmonização facial, sempre depois da avaliação.",
+        "Arte em fundo creme e o texto: Depilação a laser. E a barba? A meia barba também entra, com o plano de sessões definido na avaliação.",
+        "Arte em fundo creme e o texto: Dúvida comum. \"Quantas sessões para a barba?\" Depende do pelo e da pele. Uma reavaliação no caminho mostra os próximos passos.",
+        "Arte em fundo creme e o texto: Harmonização facial. Sem exagero. O foco é o equilíbrio do rosto. A avaliação olha o seu caso e diz o que faz sentido, ou o que não faz.",
+        "Arte em fundo creme e o texto: Avaliação gratuita. Comece pela conversa. Agende pelo WhatsApp. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "alt_text": "Arte em fundo creme com um busto masculino de cerâmica com fio dourado e o texto: Para eles. Homem também se cuida aqui. Laser e harmonização facial, sempre depois da avaliação.",
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Homem também se cuida, e por aqui a ordem é a mesma para todo mundo: primeiro a avaliação.\n\nNo laser, a meia barba também entra, com o plano de sessões definido na avaliação. A pergunta que sempre aparece é \"quantas sessões?\". Depende do pelo e da pele, e uma reavaliação no caminho mostra os próximos passos.\n\nNa harmonização facial, o foco é o equilíbrio do rosto, sem exagero. A avaliação diz o que faz sentido para você, ou o que não faz.\n\nMarca um amigo que já te perguntou sobre isso.\n\nAgende a sua avaliação gratuita pelo WhatsApp. O link está na bio.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "origem": "mesa-unicorpos",
+      "observacao": "N9 · Homem também se cuida aqui, para 27/01/2027 (tela 1 v04 com busto masculino do Gemini, autorizado pelo Leonardo em 09/12/2026; telas 2 a 5 v02; sem fênix). Copy aprovada pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 2 voltas do Revisor); artes aprovadas pelo Leonardo em 09/12/2026 (\"Aprovo\", depois de 4 voltas do Revisor); carga no robô autorizada pelo Leonardo em 09/12/2026 (\"Pode carregar\"). Fonte: 04-Entregas/Roteiros/2026-12-09-calendario-janeiro-2027-feed.md e 04-Entregas/Posts/2026-12-09-imagem-feed-janeiro-2027-v1.md."
+    },
+    {
+      "dia": 60,
+      "acao": "avisar",
+      "arquivo": "JAN-0129-PACO",
+      "imagem": "img/JAN-0129-PACO.jpg",
+      "alt_text": "Arte em fundo creme com o texto: Depilação a laser. Pacote ou sessão avulsa? A sessão avulsa é paga por atendimento. O pacote reúne 6 sessões para você seguir o plano com constância. Qual faz sentido para você, a avaliação mostra. A avaliação gratuita define a indicação de cada procedimento.",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Como o laser é feito em várias sessões, a pergunta aparece cedo: pacote ou avulsa?\n\nA sessão avulsa é paga por atendimento. O pacote reúne 6 sessões e ajuda a manter o ritmo do tratamento. Depois delas, uma reavaliação define os próximos passos.\n\nAlguns dos pacotes:\n\n• Meia barba\n• Buço + axilas\n• Axilas + virilha\n• Meia perna + axilas + virilha\n• Perna inteira + axilas + virilha\n\nO plano de sessões e a combinação que fazem sentido para você, a avaliação gratuita mostra. Os valores, a gente passa no WhatsApp.\n\nA avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "AVISO: a peça está pronta, mas NÃO publica até a Dra. Helena dar ciência na legenda e no rodapé (pendente desde 25/11/2026). Com a ciência, trocar 'acao' de 'avisar' para 'publicar'. Nada foi publicado hoje. Peça 9 · Pacote ou sessão avulsa, para 29/01/2027 (arte v07 = v06 aprovada com o rodapé 'gratuita'). Copy e arte aprovadas pelo Leonardo em novembro/2026, com o risco da palavra 'pacote' assumido em 25/11/2026; rodapé 'gratuita' em 09/12/2026."
     }
   ]
 }
