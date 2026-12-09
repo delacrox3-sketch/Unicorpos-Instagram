@@ -261,8 +261,15 @@
     },
     {
       "dia": 29,
-      "acao": "avisar",
-      "observacao": "Previsto para 15/12 no calendário de dezembro: Natal 4 · Amigo secreto (post). Falta: texto completo depois das decisões do vale, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+      "acao": "publicar",
+      "arquivo": "NAT-1215-AMIG",
+      "imagem": "img/NAT-1215-AMIG.jpg",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Tirou alguém que vive correndo e você não faz ideia do que dar?\n\nO Vale Unicorpos é um crédito em valor. Você escolhe quanto e pede pelo WhatsApp. O vale chega com o nome da pessoa assim que o pagamento é confirmado, no horário de atendimento. Se a troca for em mãos, o envelope impresso fica pronto na clínica até 23/12.\n\nQuem ganha agenda a avaliação gratuita e usa o crédito no que ela indicar. Você acerta o presente sem precisar escolher procedimento por ninguém.\n\nPedido pelo link na bio. As condições estão no destaque Vale-presente.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "alt_text": "Arte em fundo creme com uma caixa de presente de cerâmica amarrada com fio dourado e o texto: Amigo secreto. Tirou alguém que merece uma pausa? Dê o Vale Unicorpos. Você escolhe o valor e ele chega pelo WhatsApp com o nome da pessoa. Ela usa depois da avaliação gratuita. A avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "Natal, para 15/12/2026. Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
     },
     {
       "dia": 30,
@@ -293,8 +300,15 @@
     },
     {
       "dia": 31,
-      "acao": "avisar",
-      "observacao": "Previsto para 17/12 no calendário de dezembro: Natal 5 · Para quem vai dar presente (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+      "acao": "publicar",
+      "arquivo": "NAT-1217-PRES",
+      "imagem": "img/NAT-1217-PRES.jpg",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Para você que vai dar presente e ainda não faz ideia do quê.\n\nPerfume ela já tem. Roupa tem o risco do tamanho. E procedimento estético ninguém deveria escolher pelo outro.\n\nNo Vale Unicorpos, você escolhe o valor e pede pelo WhatsApp. Quem ganha agenda a avaliação gratuita, e é ela que mostra o que faz sentido. O crédito vai para isso.\n\nO vale chega pelo WhatsApp com o nome dela, assim que o pagamento é confirmado, no horário de atendimento. Quer entregar em mãos? O envelope impresso fica pronto na clínica até 23/12.\n\nServe para a esposa, a namorada, a mãe, a irmã.\n\nPedido pelo link na bio. As condições estão no destaque Vale-presente.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "alt_text": "Arte em fundo creme com uma árvore de Natal de cerâmica creme com fio dourado e o texto: Presente de Natal. Para você que vai dar presente e ainda não faz ideia do quê. Vale Unicorpos. Você escolhe o valor. Quem ganha descobre na avaliação gratuita o que faz sentido para ela. A avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "Natal, para 17/12/2026. Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
     },
     {
       "dia": 32,
@@ -308,18 +322,56 @@
     },
     {
       "dia": 35,
-      "acao": "avisar",
-      "observacao": "Previsto para 23/12 no calendário de dezembro: Natal 7 · Última hora (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+      "acao": "publicar",
+      "arquivo": "NAT-1223-ULTI",
+      "imagem": "img/NAT-1223-ULTI.jpg",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "Esqueceu o presente? Ainda dá tempo.\n\nO Vale Unicorpos é digital. Você escolhe o valor, pede pelo WhatsApp e ele chega com o nome de quem vai ganhar assim que o pagamento é confirmado. O WhatsApp atende das 9h às 19h.\n\nHoje é o último dia do envelope impresso na clínica. Depois de hoje, o vale segue pelo WhatsApp.\n\nQuem ganha agenda a avaliação gratuita e usa o crédito no que ela indicar, em até 12 meses.\n\nPedido pelo link na bio. As condições estão no destaque Vale-presente.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "alt_text": "Arte em fundo creme com uma caixa de presente e um envelope de cerâmica amarrados com fio dourado e o texto: Última hora. Esqueceu o presente? Ainda dá tempo. O Vale Unicorpos chega pelo WhatsApp assim que o pagamento é confirmado. Atendimento das 9h às 19h. A avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "Natal, para 23/12/2026. Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
     },
     {
       "dia": 37,
-      "acao": "avisar",
-      "observacao": "Previsto para 28/12 no calendário de dezembro: Natal 8 · Ganhou um Vale Unicorpos? (carrossel). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+      "acao": "publicar",
+      "arquivo": "NAT-1228-GANH",
+      "imagens": [
+        "img/NAT-1228-GANH-01.jpg",
+        "img/NAT-1228-GANH-02.jpg",
+        "img/NAT-1228-GANH-03.jpg",
+        "img/NAT-1228-GANH-04.jpg",
+        "img/NAT-1228-GANH-05.jpg",
+        "img/NAT-1228-GANH-06.jpg",
+        "img/NAT-1228-GANH-07.jpg"
+      ],
+      "categoria": "estetica",
+      "tipo": "carrossel",
+      "legenda": "Ganhou um Vale Unicorpos de Natal? O próximo passo é simples.\n\nChame a Unicorpos no WhatsApp, informe o código do vale e agende a sua avaliação gratuita. É ela que mostra o que faz sentido para você, e o crédito vai para isso.\n\nSe o serviço custar mais que o crédito, a diferença é paga no atendimento. Se custar menos, o saldo fica guardado. Você tem 12 meses, contados da data da compra, e pode passar o vale para outra pessoa.\n\nConhece alguém que ganhou? Manda este post.\n\nWhatsApp na bio. As condições estão no destaque Vale-presente.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "alt_text": "Arte em fundo creme com uma árvore de Natal e um envelope de cerâmica com fio dourado e o texto: Ganhou um Vale Unicorpos? Veja como usar.",
+      "alt_texts": [
+        "Arte em fundo creme com uma árvore de Natal e um envelope de cerâmica com fio dourado e o texto: Ganhou um Vale Unicorpos? Veja como usar.",
+        "Arte em fundo creme com um envelope de cerâmica e o texto: 1. Guarde o código. Ele está no vale que chegou pelo WhatsApp ou no envelope.",
+        "Arte em fundo creme com o texto: 2. Agende a avaliação gratuita. Chame no WhatsApp e informe o código do vale. Atendimento das 9h às 19h.",
+        "Arte em fundo creme com o texto: 3. A avaliação vem antes de tudo. Ela mostra o que faz sentido para você. O crédito vai para o que ela indicar, entre os serviços da clínica.",
+        "Arte em fundo creme com o texto: 4. Crédito, diferença e saldo. Se o serviço custar mais que o crédito, você paga a diferença no atendimento. Se custar menos, o saldo fica guardado para usar dentro dos 12 meses.",
+        "Arte em fundo creme com uma caixa de presente de cerâmica e o texto: 5. Você tem 12 meses. Contados da data da compra. Não vai usar? Pode passar o vale para outra pessoa.",
+        "Arte em fundo creme com uma caixa de presente e uma árvore de Natal de cerâmica pequenas e o texto: Agende a sua avaliação gratuita. O WhatsApp está na bio. As condições completas estão no destaque Vale-presente. A avaliação gratuita define a indicação de cada procedimento."
+      ],
+      "origem": "mesa-unicorpos",
+      "observacao": "Natal 8 · Ganhou um Vale Unicorpos, para 28/12/2026 (telas 1 e 7 v01, 2 a 6 v02). Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
     },
     {
       "dia": 39,
-      "acao": "avisar",
-      "observacao": "Previsto para 30/12 no calendário de dezembro: Natal 9 · E o seu presente, quem dá? (post). Falta: texto completo, arte, Revisor e ok do Leonardo. Quando a peça for aprovada, esta linha é trocada pela peça. (Criado em 08/12/2026.)"
+      "acao": "publicar",
+      "arquivo": "NAT-1230-SEUP",
+      "imagem": "img/NAT-1230-SEUP.jpg",
+      "categoria": "estetica",
+      "tipo": "post",
+      "legenda": "E o seu presente, quem dá?\n\nDezembro foi de amigo secreto, família, lista de presentes. A sua vez costuma ficar para depois.\n\nSe for para começar por algum lugar, comece pela avaliação gratuita. Ela olha o seu caso e mostra o que faz sentido para você.\n\nAgende pelo WhatsApp, no link da bio. Se preferir, o Vale Unicorpos também pode sair no seu nome.\n\nA avaliação gratuita define a indicação de cada procedimento.\n\nUnicorpos, Sobradinho (DF)",
+      "alt_text": "Arte em fundo creme com uma caixa de presente e uma árvore de Natal de cerâmica com fio dourado e o texto: Para você. E o seu presente, quem dá? Dezembro foi de cuidar da lista de todo mundo. A sua pode começar pela avaliação gratuita. A avaliação gratuita define a indicação de cada procedimento.",
+      "origem": "mesa-unicorpos",
+      "observacao": "Natal, para 30/12/2026. Copy aprovada pelo Leonardo em 08/12/2026 (\"Aprovo todas\"); artes conferidas pelo Revisor (08/12) e aprovadas pelo Leonardo em 08/12; imagens de cerâmica do Gemini com trava de IA assumida para a campanha de Natal (Decisoes 08/12). Substitui o aviso criado em 08/12."
     }
   ]
 }
